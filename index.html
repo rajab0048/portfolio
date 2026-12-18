@@ -309,6 +309,12 @@ footer{background:var(--dk);color:rgba(255,255,255,.5);text-align:center;padding
 .about .ph img{object-position:50% 22%}
 .ph.has{font-size:0}
 .cv{margin-top:6px}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.cert{display:block;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:.3s;color:inherit;text-decoration:none}
+.cert:hover{border-color:var(--accent);transform:translateY(-3px)}
+.cert img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top;display:block;border-bottom:1px solid var(--line);background:#fff}
+.cert div{padding:16px 20px 20px}.cert small{font-family:var(--mono);font-size:.7rem;color:var(--text3);letter-spacing:.06em}
+.cert h3{font-size:1.02rem;font-weight:600;margin:6px 0 8px}.cert span{font-size:.82rem;color:var(--accent)}
 </style>
 </head>
 <body>
@@ -327,10 +333,10 @@ footer{background:var(--dk);color:rgba(255,255,255,.5);text-align:center;padding
       <div class="pill"><i></i> OPEN FOR NEW PROJECTS · LAHORE, PAKISTAN</div>
       <h1>Your tools should do the work, <i>not your team.</i></h1>
       <p class="sub">I'm Rajab, a CRM &amp; automation developer. I set up <b>CRM systems</b>, connect your tools with Make.com, n8n and Zapier, and automate your follow-ups so your team gets hours back every week.</p>
-      <ul class="ticks"><li>3× HubSpot Academy certified</li><li>Lahore · UTC+5</li><li>Free discovery call</li></ul>
+      <ul class="ticks"><li>4× HubSpot Academy certified</li><li>Lahore · UTC+5</li><li>Free discovery call</li></ul>
       <div class="cta"><a href="#contact" class="btn p">Book a free call →</a><a href="#work" class="btn g">See my work</a></div>
       <div class="stats">
-        <div><b data-n="3" data-s="">0</b><span>HubSpot certifications</span></div>
+        <div><b data-n="4" data-s="">0</b><span>HubSpot certifications</span></div>
         <div><b data-n="5" data-s="">0</b><span>CRM platforms</span></div>
         <div><b data-n="15">0</b><span>Tools in my stack</span></div>
       </div>
@@ -338,7 +344,7 @@ footer{background:var(--dk);color:rgba(255,255,255,.5);text-align:center;padding
     <div class="portrait">
       <div class="ph has"><img src="photo-rajab-refined.png" alt="Rajab Ali, CRM and automation developer" width="1200" height="1500"></div>
       <div class="cap"><b>Rajab Ali</b><span>CRM &amp; Automation Developer</span></div>
-      <div class="float a"><b>3× HubSpot certified</b>Sales · Service · Marketing</div>
+      <div class="float a"><b>4× HubSpot certified</b>Sales · Service · Marketing · Reporting</div>
       <div class="float b"><b>SFMC → GoHighLevel</b>Full migration delivered</div>
     </div>
   </div>
@@ -457,7 +463,7 @@ footer{background:var(--dk);color:rgba(255,255,255,.5);text-align:center;padding
     <div class="ey">05 — About</div>
     <h2>Hi, I'm Rajab. I treat your CRM like a <i>system.</i></h2>
     <p>I'm a CRM and automation developer based in Lahore, Pakistan. Since June 2026 I've worked at Growlyze Technologies, configuring HubSpot for multiple clients, building Make.com and n8n workflows, and running a CRM migration from Salesforce Marketing Cloud to GoHighLevel.</p>
-    <p>I'm studying BS Computer Science at Virtual University of Pakistan and hold three HubSpot Academy certifications. I'm early in my career, and I make up for it with careful, documented work and clear communication.</p>
+    <p>I'm studying BS Computer Science at Virtual University of Pakistan and hold four HubSpot Academy certifications. I'm early in my career, and I make up for it with careful, documented work and clear communication.</p>
     <div class="facts">
       <div><small>Based in</small><b>Lahore, Pakistan</b></div>
       <div><small>Time zone</small><b>PKT (UTC+5)</b></div>
@@ -469,15 +475,23 @@ footer{background:var(--dk);color:rgba(255,255,255,.5);text-align:center;padding
 </div></section>
 
 <!-- CREDENTIALS -->
-<section style="background:var(--bg2)"><div class="w">
+<section id="certs" style="background:var(--bg2)"><div class="w">
   <div class="ey">06 — Credentials</div>
   <h2>Certified <i>where it counts.</i></h2>
   <p class="lead">Training and certifications behind the work.</p>
-  <div class="grid3">
-    <div class="card rv"><small>HUBSPOT ACADEMY</small><h3>HubSpot Sales Software</h3><small>Certification</small></div>
-    <div class="card rv"><small>HUBSPOT ACADEMY</small><h3>HubSpot Service Hub</h3><small>Certification</small></div>
-    <div class="card rv"><small>HUBSPOT ACADEMY</small><h3>HubSpot Marketing Software</h3><small>Certification</small></div>
-    <div class="card rv"><small>MAKE.COM</small><h3>AI Automation Explorer</h3><small>Certification</small></div>
+  <div class="certs">
+    <a class="cert rv" href="certs/hubspot-sales-hub.jpg" target="_blank" rel="noopener"><img src="certs/hubspot-sales-hub.jpg" alt="HubSpot Sales Hub Software certificate" loading="lazy"><div><small>HUBSPOT ACADEMY</small><h3>HubSpot Sales Hub Software</h3><span>View certificate ↗</span></div></a>
+    <a class="cert rv" href="certs/hubspot-service-hub.jpg" target="_blank" rel="noopener"><img src="certs/hubspot-service-hub.jpg" alt="HubSpot Service Hub Software certificate" loading="lazy"><div><small>HUBSPOT ACADEMY</small><h3>HubSpot Service Hub Software</h3><span>View certificate ↗</span></div></a>
+    <a class="cert rv" href="certs/hubspot-marketing-hub.jpg" target="_blank" rel="noopener"><img src="certs/hubspot-marketing-hub.jpg" alt="HubSpot Marketing Hub Software certificate" loading="lazy"><div><small>HUBSPOT ACADEMY</small><h3>HubSpot Marketing Hub Software</h3><span>View certificate ↗</span></div></a>
+    <a class="cert rv" href="certs/hubspot-reporting.jpg" target="_blank" rel="noopener"><img src="certs/hubspot-reporting.jpg" alt="HubSpot Reporting certificate" loading="lazy"><div><small>HUBSPOT ACADEMY</small><h3>HubSpot Reporting</h3><span>View certificate ↗</span></div></a>
+    <a class="cert rv" href="certs/make-ai-automation-explorer.pdf" target="_blank" rel="noopener"><img src="certs/make-ai-automation-explorer.jpg" alt="AI Automation Explorer certificate" loading="lazy"><div><small>MAKE.COM</small><h3>AI Automation Explorer</h3><span>View certificate ↗</span></div></a>
+    <a class="cert rv" href="certs/klaviyo-practitioner.pdf" target="_blank" rel="noopener"><img src="certs/klaviyo-practitioner.jpg" alt="Klaviyo Practitioner certificate" loading="lazy"><div><small>KLAVIYO ACADEMY</small><h3>Klaviyo Practitioner</h3><span>View certificate ↗</span></div></a>
+    <a class="cert rv" href="certs/make-ai-agent-builder.pdf" target="_blank" rel="noopener"><img src="certs/make-ai-agent-builder.jpg" alt="AI Agent Builder certificate" loading="lazy"><div><small>MAKE.COM</small><h3>AI Agent Builder</h3><span>View certificate ↗</span></div></a>
+    <a class="cert rv" href="certs/google-ads-search.png" target="_blank" rel="noopener"><img src="certs/google-ads-search.png" alt="Google Ads Search Certification certificate" loading="lazy"><div><small>GOOGLE</small><h3>Google Ads Search Certification</h3><span>View certificate ↗</span></div></a>
+    <a class="cert rv" href="certs/clio-certified-administrator.pdf" target="_blank" rel="noopener"><img src="certs/clio-certified-administrator.jpg" alt="Clio Certified Administrator certificate" loading="lazy"><div><small>CLIO ACADEMY</small><h3>Clio Certified Administrator</h3><span>View certificate ↗</span></div></a>
+    <a class="cert rv" href="certs/clio-work.pdf" target="_blank" rel="noopener"><img src="certs/clio-work.jpg" alt="Clio Work certificate" loading="lazy"><div><small>CLIO ACADEMY</small><h3>Clio Work</h3><span>View certificate ↗</span></div></a>
+  </div>
+  <div class="grid3" style="margin-top:18px">
     <div class="card rv"><small>PEAK SOLUTION COLLEGE</small><h3>Web Development</h3><small>2024</small></div>
     <div class="card rv"><small>VIRTUAL UNIVERSITY OF PAKISTAN</small><h3>BS Computer Science</h3><small>2022 – Present</small></div>
   </div>
