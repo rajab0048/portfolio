@@ -6,6 +6,23 @@
 <title>Rajab Ali | HubSpot, GoHighLevel & Workflow Automation</title>
 <meta name="description" content="Explore Rajab Ali’s CRM implementation, migration and workflow automation projects using HubSpot, GoHighLevel, Make and n8n.">
 <meta name="theme-color" content="#f8f9f4">
+<link rel="canonical" href="https://rajab0048.github.io/portfolio/">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon.png">
+<link rel="icon" type="image/svg+xml" sizes="any" href="favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rajab0048.github.io/portfolio/">
+<meta property="og:title" content="Rajab Ali | CRM &amp; Automation Developer">
+<meta property="og:description" content="See how I help sales teams set up CRMs, migrate customer data and automate follow-ups with HubSpot, GoHighLevel, Make and n8n.">
+<meta property="og:image" content="https://rajab0048.github.io/portfolio/rajab-ali-preview.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rajab Ali, CRM and automation developer for HubSpot, GoHighLevel, Make and n8n">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rajab Ali | CRM &amp; Automation Developer">
+<meta name="twitter:description" content="Explore my CRM setup, migration and workflow automation projects.">
+<meta name="twitter:image" content="https://rajab0048.github.io/portfolio/rajab-ali-preview.jpg">
+<meta name="twitter:image:alt" content="Rajab Ali, CRM and automation developer for HubSpot, GoHighLevel, Make and n8n">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Instrument+Serif:ital@1&display=swap">
@@ -71,6 +88,8 @@ h3{font-size:clamp(23px,2vw,29px);letter-spacing:-.035em;line-height:1.22}
 .project:is(:hover,:focus-visible)::before{opacity:1}
 .project:is(:hover,:focus-visible)::after{opacity:.1;transform:rotate(0) scale(1)}
 .project .top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:22px}
+.project h3{margin-bottom:20px;transition:color .3s}
+.project:is(:hover,:focus-visible) h3{color:white}
 .tagc{font-family:var(--mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--c);font-weight:700;transition:.3s}
 .smp{font-style:normal;font-family:var(--mono);font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;border:1px dashed var(--line2);color:var(--text3);border-radius:99px;padding:2px 10px;white-space:nowrap}
 .ba{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:20px}
@@ -263,7 +282,7 @@ dialog#cs::backdrop{background:rgba(4,20,18,.62);backdrop-filter:blur(5px)}
 }
 @media(max-width:800px){
 nav{height:68px}.brand{font-size:19px}.logo{width:34px;height:34px}
-#menu{display:block;width:42px;height:42px;font-size:24px}
+#menu{display:block;order:1;width:42px;height:42px;font-size:24px}
 nav .btn{margin-left:auto;padding:11px 14px;gap:7px}
 .navlinks{display:none;position:absolute;inset:100% 0 auto;padding:14px 5%;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 22px 32px #102e2612}
 .navlinks.open{display:grid;gap:0}.navlinks a{padding:11px 0}
@@ -273,7 +292,13 @@ nav .btn{margin-left:auto;padding:11px 14px;gap:7px}
 .portrait{width:min(85%,380px);margin:0 auto 14px}
 .portrait img{aspect-ratio:1.2;object-position:50% 15%}
 .block{padding:52px 0}.heading{align-items:start;flex-direction:column;gap:16px;margin-bottom:24px}
-.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:15px 6px;padding:22px 0}
+}
+@media(max-width:1100px){
+.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:18px 6px;padding:22px 0}
+.tools .label{display:none}
+.tools span{justify-content:center}
+}
+@media(max-width:800px){
 .tools span{justify-content:center;font-size:14px;gap:5px}.tools svg,.tools img{width:21px;height:21px}
 }
 @media(max-width:560px){
@@ -299,9 +324,9 @@ nav.row{gap:6px}.brand{font-size:17px;gap:7px}.btn{font-size:14px;gap:8px;paddin
 <body id="top">
 <header><nav class="wrap row" aria-label="Main">
 <a class="brand" href="#top"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M5 27V6h12a6 6 0 0 1 0 12H6m9 0 10 10"/><circle cx="25" cy="26" r="3" fill="currentColor"/></svg>Rajab Ali</a>
+<button id="menu" aria-label="Toggle navigation" aria-controls="links" aria-expanded="false">☰</button>
 <div class="navlinks" id="links"><a href="#work">Work</a><a href="#services">Services</a><a href="#process">Process</a><a href="#about">About</a><a href="#faq">FAQ</a></div>
 <a class="btn" href="#contact">Let’s talk <span>↗</span></a>
-<button id="menu" aria-label="Toggle navigation" aria-controls="links" aria-expanded="false">☰</button>
 </nav></header>
 <main>
 <section class="wrap hero">
@@ -312,7 +337,7 @@ nav.row{gap:6px}.brand{font-size:17px;gap:7px}.btn{font-size:14px;gap:8px;paddin
 <div class="actions"><a class="btn" href="#contact">Discuss a project <span>↗</span></a><a class="btn ghost" href="#work">See my work <span>↓</span></a></div>
 <div class="stamp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2 3 6v6q1 6 9 10 8-4 9-10V6Z"/><path d="m8 11 3 3 5-5"/></svg>4× HubSpot Academy certified</div>
 </div>
-<figure class="portrait"><img src="photo-rajab-refined.png" width="1200" height="1500" fetchpriority="high" alt="Rajab Ali, CRM and automation developer">
+<figure class="portrait"><img src="photo-rajab-refined.webp" width="1200" height="1500" fetchpriority="high" alt="Rajab Ali, CRM and automation developer">
 <figcaption><strong>Rajab Ali</strong><span>CRM &amp; Automation Developer</span></figcaption></figure>
 </section>
 <div class="wrap tools"><div class="label">Core platforms</div>
@@ -373,7 +398,7 @@ nav.row{gap:6px}.brand{font-size:17px;gap:7px}.btn{font-size:14px;gap:8px;paddin
 <a class="plain" href="Rajab_Ali_CV.pdf" target="_blank" rel="noopener">View résumé ↗</a></div>
 <div><h3 style="margin-bottom:18px">Training &amp; certifications</h3>
 <div class="certlist"><a href="certs/hubspot-sales-hub.jpg" target="_blank" rel="noopener"><img src="certs/hubspot-sales-hub.jpg" loading="lazy" alt=""><span aria-hidden="true">↗</span>HubSpot Sales Hub Software</a>
-<a href="certs/hubspot-service-hub.jpg" target="_blank" rel="noopener"><img src="certs/hubspot-service-hub.jpg" loading="lazy" alt=""><span aria-hidden="true">↗</span>HubSpot Service Hub Software</a>
+<a href="certs/hubspot-service-hub.png" target="_blank" rel="noopener"><img src="certs/hubspot-service-hub.png" loading="lazy" alt=""><span aria-hidden="true">↗</span>HubSpot Service Hub Software</a>
 <a href="certs/hubspot-marketing-hub.jpg" target="_blank" rel="noopener"><img src="certs/hubspot-marketing-hub.jpg" loading="lazy" alt=""><span aria-hidden="true">↗</span>HubSpot Marketing Hub Software</a>
 <a href="certs/hubspot-reporting.jpg" target="_blank" rel="noopener"><img src="certs/hubspot-reporting.jpg" loading="lazy" alt=""><span aria-hidden="true">↗</span>HubSpot Reporting</a></div>
 <details><summary>Six more certificates</summary><div class="certlist"><a href="certs/make-ai-automation-explorer.pdf" target="_blank" rel="noopener"><img src="certs/make-ai-automation-explorer.jpg" loading="lazy" alt=""><span aria-hidden="true">↗</span>AI Automation Explorer</a>
@@ -429,9 +454,13 @@ function toggleMenu(open){
   $('#links').classList.toggle('open',open);
   menu.setAttribute('aria-expanded',String(open));
   menu.textContent = open ? '×' : '☰';
+  if(open) $('#links a').focus({preventScroll:true});
 }
 menu.onclick = () => toggleMenu(menu.getAttribute('aria-expanded')==='false');
 document.addEventListener('click',e=>{if(!menu.contains(e.target)) toggleMenu(false)});
+document.addEventListener('focusin',e=>{
+  if(menu.getAttribute('aria-expanded')==='true' && e.target!==menu && !$('#links').contains(e.target)) toggleMenu(false);
+});
 document.addEventListener('keydown',e=>{
   if(e.key==='Escape' && menu.getAttribute('aria-expanded')==='true'){toggleMenu(false);menu.focus()}
 });
@@ -440,10 +469,22 @@ document.addEventListener('keydown',e=>{
 const form=$('#brief'), fields=form.querySelector('fieldset'), send=$('#send');
 const topic=$('#topic'), message=$('#message'), statusText=$('#status');
 const sendLabel=send.textContent;
-document.querySelectorAll('[data-topic]').forEach(a=>a.onclick=()=>{
-  if(fields.disabled) return;
-  topic.selectedIndex=Number(a.dataset.topic);
+let inquirySource='';
+form.addEventListener('reset',()=>{inquirySource=''});
+document.addEventListener('click',e=>{
+  const link=e.target.closest('a[href="#contact"]');
+  if(!link || fields.disabled || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+  const study=link.closest('#cs') && studies.get(location.hash);
+  inquirySource=study ? study.source : '';
+  if(study || link.dataset.topic) topic.selectedIndex=Number(study?.topic ?? link.dataset.topic);
   clearBriefStatus();
+  if(study){
+    e.preventDefault();
+    dialog.close();
+    document.body.style.overflow='';
+    location.hash='contact';
+    form.elements.namedItem('name').focus();
+  }
 });
 function clearBriefStatus(){
   $('#manual').hidden=true;
@@ -460,6 +501,7 @@ form.onsubmit=async e=>{
   e.preventDefault();
   if(fields.disabled || form.elements.botcheck.checked || !validBrief()) return;
   const payload=new FormData(form);
+  if(inquirySource) payload.set('Case study',inquirySource);
   clearBriefStatus();
   fields.disabled=true;
   send.textContent='Sending…';
@@ -500,6 +542,7 @@ $('#copy').onclick=async()=>{
 const GL="Growlyze Technologies, 2026",ROLE="Junior CRM &amp; Automation Developer";
 const CS={
 handoffs:{c:"#ff7a59",tag:"HubSpot · RevOps · Service Hub",
+ topic:1,source:"HubSpot sales and onboarding handoffs",
  title:"From scattered handoffs to one connected customer journey.",
  sum:"A software company sells an AI platform to hospitality and private-event venues. Sales rules lived in a Miro board, onboarding in a separate tool and demos in personal calendars. Now the whole journey runs from HubSpot, from first lead to support ticket.",
  meta:[["Industry","Hospitality AI · SaaS"],["Platform","HubSpot Sales + Service Hub"],["My role",ROLE],["Delivered",GL]],
@@ -536,6 +579,7 @@ handoffs:{c:"#ff7a59",tag:"HubSpot · RevOps · Service Hub",
  note:"Figures are HubSpot dashboard snapshots (November 2026). They show how much work the system tracks, not a measured before/after result."},
 
 migration:{c:"#0a8fd1",tag:"CRM migration · Salesforce → GoHighLevel · n8n",
+ topic:4,source:"Salesforce Marketing Cloud to GoHighLevel migration",
  title:"Rebuilt the investor journey when the client left Marketing Cloud.",
  sum:"A US financial platform offers Cash and IRA crypto accounts. Its follow-up ran on Salesforce Marketing Cloud, which the client was retiring. Contacts, history and journeys were moved to GoHighLevel and kept in sync with Salesforce through n8n.",
  meta:[["Industry","Financial technology · US"],["Platform","Salesforce · GoHighLevel · n8n"],["My role",ROLE],["Delivered",GL]],
@@ -579,6 +623,7 @@ migration:{c:"#0a8fd1",tag:"CRM migration · Salesforce → GoHighLevel · n8n",
  note:"Reported from dashboards dated 11 November 2026. They show a clean migration and healthy sending, not revenue or investment results. Nine Marketing Cloud journeys were documented and seven GoHighLevel workflows are reported, so those two counts aren't a like-for-like comparison."},
 
 payments:{c:"#0d9488",tag:"Ontraport · Make.com · Payment recovery",
+ topic:3,source:"Ontraport payment recovery for two brands",
  title:"Payment recovery and brand segmentation in one CRM.",
  sum:"Two sister brands are health-education businesses in Australia. Students were failing at checkout with no recovery messages, website sign-ups bypassed the CRM, and both brands shared one flat contact list.",
  meta:[["Industry","Health & education · Australia"],["Platform","Ontraport · Make.com · WordPress"],["My role",ROLE],["Team project","Growlyze Technologies, Jan–Nov 2026"]],
@@ -625,6 +670,7 @@ payments:{c:"#0d9488",tag:"Ontraport · Make.com · Payment recovery",
  note:"Payment figures are reported snapshots from different dates and scopes, not a controlled before/after study."},
 
 trials:{c:"#4f46e5",tag:"HubSpot · Sales + Service · RingCentral",
+ topic:1,source:"HubSpot sales and trial automation for automotive AI",
  title:"Gave every prospect, trial and support request an owner and a next step.",
  sum:"An automotive software company sells a managed AI receptionist to auto-repair shops and dealerships: a demo, a managed trial, then ongoing service. Those steps used to live in scattered notes, so a connected HubSpot system now carries them from first call to support ticket.",
  meta:[["Industry","Automotive AI · SaaS"],["Platform","HubSpot Sales + Service · RingCentral"],["My role",ROLE],["Delivered",GL]],
